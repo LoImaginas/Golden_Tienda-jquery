@@ -1,0 +1,27 @@
+body {
+  background-color: #f8f9fa;
+}
+
+header h1 {
+  font-size: 50px;
+  font-weight: 800;
+}
+
+.producto {
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.producto.favoritoProducto {
+  background-color: rgba(255,215,0,0.15);
+  box-shadow: 0 0 10px rgba(255,215,0,0.5);
+}
+
+.btn-fav i {
+  font-size: 26px;
+}
+
+/* Corazón dorado cuando está marcado */
+.bi-heart-fill {
+  color: #FFD700 !important;
+}
